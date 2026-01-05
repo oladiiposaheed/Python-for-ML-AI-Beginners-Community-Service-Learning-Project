@@ -1,0 +1,31 @@
+number = int(input('Enter a number and enter 0 to stop: '))
+even_counter = 0
+odd_counter = 0
+total = 0
+counter = 0
+total_even = 0
+total_odd = 0
+while number != 0:
+    
+    #check if number is even
+    if number % 2 == 0:
+        even_counter += 1
+        total_even += number
+    else:
+        odd_counter += 1
+        total_odd += number
+    
+    counter += 1
+    total += number
+    
+    number = int(input('Enter a new number and enter 0 to stop: '))
+
+average = total / counter
+   
+print(f'Total Even Numbers: {even_counter}')
+print(f'Total Odd Number: {odd_counter}')
+print(f'Total numbers entered: {counter}')
+print(f'Sum of numbers: {total}')
+print(f'Sum even numbers: {total_even}')
+print(f'Sum odd numbers: {total_odd}')
+print(f'Average: {average:.2f}')
