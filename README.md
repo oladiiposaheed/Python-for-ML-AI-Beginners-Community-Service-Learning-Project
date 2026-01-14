@@ -15,4 +15,3 @@ Watch the full learning series here:
 
 - https://drive.google.com/drive/folders/1LyjHLNBxkDSaJL_6E5P5mtoYtB5N45q5?dmr=1&ec=wgc-drive-hero-goto
 
-*(Replace `link-to-video` with YouTube/Google
